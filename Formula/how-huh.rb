@@ -1,8 +1,8 @@
 class HowHuh < Formula
   desc "Turn a task into a shell command, or explain one, using Claude"
   homepage "https://github.com/abduelhamit/how-huh"
-  url "https://github.com/abduelhamit/how-huh/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f20478aa1a0b159817dffd93cd113a146b4d537ef3d40dcc88295f7599124e07"
+  url "https://github.com/abduelhamit/how-huh/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "8fea7c71b4afe98fdfe6d5130f4bdd7ca51b83f134376707515acbfbbb1b9330"
   license "MIT"
 
   depends_on "go" => :build
